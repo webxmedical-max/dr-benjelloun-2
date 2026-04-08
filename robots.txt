@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Sitemap: https://dr-benjelloun-2.webxmed.ma/sitemap.xml
